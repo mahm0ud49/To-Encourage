@@ -1,0 +1,44 @@
+body {
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+    overflow: hidden;
+    text-align: center;
+    background-color: #000000;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+h1 {
+    color: #1a20af;
+    font-size: clamp(32px, 8vw, 50px);
+}
+
+h2 {
+    color: #1a20af;
+    font-size: clamp(32px, 8vw, 50px);
+}
+
+p {
+    color: #ffffff;
+    font-size: clamp(22px, 6vw, 30px);
+}
+
+button {
+    color: #000000;
+    background-color: #6e00b5;
+    font-size: clamp(16px, 5vw, 20px);
+    padding: 15px 25px;
+    border: none;
+    border-radius: 15px;
+}
+
+@keyframes fall {
+    from {
+        transform: translateY(0);
+    }
+
+    to {
+        transform: translateY(110vh);
+    }
+}

@@ -1,0 +1,35 @@
+body {
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+    overflow: hidden;
+    text-align: center;
+    background-color: #000000;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    color: #e90101;
+    font-size: clamp(32px, 8vw, 50px);
+}
+
+img {
+    max-width: 90%;
+    height: auto;
+    border-radius: 50px;
+}
+
+img {
+    display: block;
+    margin: auto;
+}
+
+p {
+    color: #ffffff;
+    font-size: clamp(22px, 6vw, 30px);
+}
+
+audio {
+    display: block;
+    margin: 0 auto;
+}
